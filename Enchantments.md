@@ -9,6 +9,6 @@ One of PlasmaEnchants' primary features is the 70+ Custom Enchantments within th
 | Bane of Illager | Deal 20%/L extra damage against illagers                                 | Melee Weapons | 1 |           | |
 | Thunderous      | Attack Targets are struck by lightning                                   | Swords        | 1 |           | |
 | Acidic          | Armor durability is -10 per Level, ignoring Unbreaking                   | Melee Weapons | 5 |           | |
-| Vampirism       | +2 Health/L when attacking                                               | Swords.       | 3 |           | |
+| Vampirism       | +2 Health/L when attacking, target health is subtracted by 2/Level       | Swords        | 3 |           | |
 
 *This wiki is work-in-progress and is incomplete.*
