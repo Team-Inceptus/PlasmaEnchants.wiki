@@ -55,5 +55,17 @@ One of PlasmaEnchants' primary features is the 70+ Custom Enchantments within th
 | Brisk            | Permanent Speed when held, level increases amplifier | Melee Weapons | 3
 | Clover           | Permanent Luck when equipped, level increases amplifier | Helmets | 6
 | Buoyant          | When in water, automatically float up | Leggings | 2
+| Jump             | Permanent Jump Boost when equipped, level increases amplifier | Boots | 5
+| Hermes           | Permanent Slow Falling when equipped, level increases amplifier | Boots | 2 | Jump
+| Haste            | Permanent Haste while holding, level increases amplifier | Tools | 4
+| Healer           | Permanent Regeneration when equipped, level increases amplifier | Helmets | 2
+| Flashlight       | Permanent Night Vision when equipped | Helmets | 1
+| Sniping          | +10%/L Arrow Velocity | Bow | 3
+| Mitosis          | Every 5s, Arrows are Duplicated with a maximum of 10 (L1) or 20 (L2) spawned | Bow | 2
+| Pressurized      | Arrow velocity is increased the lower you are, multiplied by level | Bow | 6
+| Explosive Shot   | Projectiles Explode on Impact, level increases yield | Bow | 3
+| Weight           | +5%/L Projectile Knockback | Ranged Weapons | 4
+| Homing           | Arrows home towards their nearest target, level increases search radius | Ranged Weapons | 3
+| Growth           | 20% Chance for the item in hand to grow durability when attacking, level increases amount | All Enchantables | 2
 
 *This wiki is work-in-progress and is incomplete.*
