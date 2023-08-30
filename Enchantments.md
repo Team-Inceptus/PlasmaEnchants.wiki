@@ -30,6 +30,30 @@ One of PlasmaEnchants' primary features is the 70+ Custom Enchantments within th
 | End Collector    | For every digit in your total amount of end mobs killed, deal an extra 7%/L damage | Melee Wepaons | 4 | All Other Collectors (except Player)
 | Boss Collector   | For every digit in your total amount of bosses killed (Warden, Wither, Ender Dragon), deal an extra 10%/L damage | Melee Weapons | 5 | All Other Collectors (except Player)
 | Deflect          | Projectiles bounce off of you | Chestplates | 1
-
+| Hardening        | Attacker loses -2/L durability | Chestplates | 3
+| Beacon of Defending | For every beacon in your chunk and the surrounding chunks, -10%/L and -2.5% per beacon tier damage | Chestplates | 5
+| Reinforcement    | 25% Chance to give the attacker 3s of Weakness, level increases amplifier | Armor | 4
+| Tank             | -3%/L Damage against axes | Armor | 3
+| Lightfoot        | If landing on soul sand or soul soil, damage is divided by the level of the enchantment + 1 | Boots | 3
+| Striding         | Immune to Lava Damage | Leggings | 1
+| Disintegraton    | -10%/L Damage from Suffocation and Falling Blocks | Leggings | 9
+| Landing          | 10%/L of Fall Damage is channeled into entities around you | Boots | 9
+| Moon Protection  | During nighttime, -5%/L damage taken | Armor | 4 | Sun Protection
+| Sun Protection   | During daytime, -5%/L damage taken | Armor | 4 | Moon Protection
+| Storm Protection | While it is raining, -5%/L damage taken | Armor | 4 | Sun Protection
+| Siphoning        | +5 HP / L from lightning damage | Helmets | 4
+| Squishy          | -25%/L damage from Thorns or Contact Damage | Chestplates | 4
+| Snow Walker      | Immune to Magma Block Damage | Boots | 1
+| Telepathy        | Block Drops automatically go into your inventory | Tools | 1
+| Blast            | Blocks in a 3x3 (L1) or 5x5 (L2) radius are also broken, except for unbreakables | Pickaxes | 2
+| Smelting         | Ores are automatically smelted (except with Silk Touch) | Pickaxes | 1
+| Vein Ripper      | All connected ores that are the same material are also broken | Pickaxes | 1
+| Bedrock Miner    | Instantly breaks Obsidian | Pickaxes | 1
+| Harvest          | Doubles (L1), Triples (L2), or Quadruples (L3) Crop Drops | Hoes | 3
+| Replenish        | Crops are automatically replanted without consuming an item | Hoes | 1
+| Lumberjack       | Trees are completely cut down | Axes | 1
+| Brisk            | Permanent Speed when held, level increases amplifier | Melee Weapons | 3
+| Clover           | Permanent Luck when equipped, level increases amplifier | Helmets | 6
+| Buoyant          | When in water, automatically float up | Leggings | 2
 
 *This wiki is work-in-progress and is incomplete.*
