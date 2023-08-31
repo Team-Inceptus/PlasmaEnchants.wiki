@@ -14,9 +14,11 @@ A Normal (or empty) Rarity has the display color as Yellow, a rare rarity has th
 
 | Name | Description | Targets | Ring Item | Rarity | Minimum MC Version | PlasmaEnchants Version Introduced |
 | ---- | ----------- | ------- | --------- | ------ | ------------------ | --------------------------------- |
-| Dirt               | +5% damage in a Plains Biome | Melee Weapons | Dirt x64 | | |
-| Sand               | +10% damage in the Desert | Melee Weapons | Sand x64 | | |
-| Red Sand           | +10% damage in the Badlands | Melee Weapons | Red Sand x64 | | |
-| Wither             | 300% damage against Wither types, gives target 15 seconds of Wither III | Axes | Wither Star x6 | Legendary | |
+| Dirt               | +5% damage in a Plains Biome | Melee Weapons | Dirt x64
+| Sand               | +10% damage in the Desert | Melee Weapons | Sand x64
+| Red Sand           | +10% damage in the Badlands | Melee Weapons | Red Sand x64
+| Wither             | 300% damage against Wither types, gives target 15 seconds of Wither III | Axes | Wither Star x6 | Legendary
+| Meat               | 400% damage against animals that drop meat (including fish) | Swords | Raw Beef x32
+| Storm              | Targets are struck by lightning and deal an additional 5-25 damage | Melee Weapons | Creeper Head
 
 *This wiki is work-in-progress and is incomplete.*
