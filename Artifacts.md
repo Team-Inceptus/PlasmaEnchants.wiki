@@ -46,5 +46,13 @@ A Normal (or empty) Rarity has the display color as Yellow, a rare rarity has th
 | Apple              | Leaves always drop Apples, Grass always drops Seeds | Shears | Apple x32
 | TNT                | 25% Chance to explode the current block | Pickaxes | TNT x64 | Epic
 | Farming            | Instantly break all Crops | Hoes | Hay Block x64 | Rare
-
-*This wiki is work-in-progress and is incomplete.*
+| Honey              | Immune to Bee Damage, Inflicts Slowness for 3s on Damager | Chestplates | Honeycomb x64 | | 1.15
+| Blackstone         | 200% Damage against Piglins and Hoglins | Melee Weapons | Blackstone x64 | Epic | 1.16
+| Netherite          | Duplicated Ancient Debris Drops | Pickaxes | Netherite Ingot x4 | Rare | 1.16
+| Warped             | For every digit in your Warped Wart Blocks Collected, projectile velocity is increased by 50% | Ranged Weapons | Warped Wart Block x48 | Rare | 1.16
+| Blast              | Immune to Explosion Damage | Chestplates | Deepslate x64 | Epic | 1.17
+| Copper             | Duplicated Copper Ore Drops | Pickaxes | Copper Ingot x64 | Rare | 1.17
+| Amethyst           | Duplicated Amethyst Drops | Pickaxes | Amethyst Shard x24 | Rare | 1.17
+| Sculk              | 300% Damage against Wardens | Melee Weapons | Echo Shard x2 | Rare | 1.19
+| Warden             | Permanent Darkness and Strength VI | Helmets | Sculk Catalyst x16 | Legendary | 1.19
+| Bamboo             | +50% Attack Knockback | Swords | Bamboo Block x64 | | 1.20
