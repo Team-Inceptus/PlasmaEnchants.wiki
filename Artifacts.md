@@ -31,5 +31,12 @@ A Normal (or empty) Rarity has the display color as Yellow, a rare rarity has th
 | Sea                | Immune to Drowning and Guardian/Dolphin Damage | Leggings | Heart of the Sea x2
 | Anvil              | 10% Chance to cancel damage | Chestplates | Anvil x48
 | Squid              | 25% Chance to inflict Blindless for 4s on damager | Helmets | Inc Sac x48
+| Zombie             | 25% Chance to inflict Weakness for 1-2s on damager | Armor | Rotten Flesh x64 | Rare
+| Bone               | 25% Chance to cancel projectile damage and reflect projectile | Chestplates | Bone x64 | Epic 
+| Prismarine         | Closest monster within a 5-block radius is repeatedly damaged like a Guardian Beam | Chestplates | Prismarine Shard x64
+| Wart               | Damage is halved in the nether | Armor | Nether Wart Block x48 | Epic
+| Poison             | Closest entity within a 5-block radius is repeatedly poisoned | Armor | Spider Eye x64 | Rare
+| Death              | Closest entity within a 7-block radius repeatedly gets the Wither Effect | Armor | Wither Rose x48 | Legendary
+| Flint              | +35% Projectile Velocity | Ranged Weapons | Flint x64
 
 *This wiki is work-in-progress and is incomplete.*
