@@ -67,5 +67,11 @@ One of PlasmaEnchants' primary features is the 70+ Custom Enchantments within th
 | Weight           | +5%/L Projectile Knockback | Ranged Weapons | 4
 | Homing           | Arrows home towards their nearest target, level increases search radius | Ranged Weapons | 3
 | Growth           | 20% Chance for the item in hand to grow durability when attacking, level increases amount | All Enchantables | 2
+| Unstick          | Gain speed when on honey blocks, level increases amplifier | Boots | 3 | Hermes | 1.15
+| Ashy             | -5%/L Damage when in the Nether, -8%/L Damage when in Basalt Deltas | Armor | 4 | | 1.16
+| Frost            | +2s/L Freeze Ticks against Targets | Melee Weapons | 3 | Flare | 1.17
+| Silicon          | If your last damage was lightning damage, deal +35%/L extra damage | Melee Weapons | 4 | Siphoning | 1.17
+| Nightfall        | 30% Chance for hit targets to gain 1.5s/L of Darkness, level increases amplifier | Swords | 2 | | 1.19
+| Chaining         | 40% Chance for arrow to go through its target | Ranged Weapons | 3 | | 1.19
 
 *This wiki is work-in-progress and is incomplete.*
