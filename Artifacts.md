@@ -19,6 +19,17 @@ A Normal (or empty) Rarity has the display color as Yellow, a rare rarity has th
 | Red Sand           | +10% damage in the Badlands | Melee Weapons | Red Sand x64
 | Wither             | 300% damage against Wither types, gives target 15 seconds of Wither III | Axes | Wither Star x6 | Legendary
 | Meat               | 400% damage against animals that drop meat (including fish) | Swords | Raw Beef x32
-| Storm              | Targets are struck by lightning and deal an additional 5-25 damage | Melee Weapons | Creeper Head
+| Storm              | Targets are struck by lightning and deal an additional 5-25 damage | Melee Weapons | Creeper Head x1
+| Steel              | Permanent Strength IV and Slowness while held | Axes | Iron Block x48 | Epic
+| Shulker            | Right-Click to summon a Shulker Bullet | Swords | Shulker Shell x48 | Epic
+| End                | 500% damage against ender mobs and 200% damage in the End | Melee Weapons | Chorus Fruit x64 | Legendary
+| Lava               | Inflicts 6s of Fire Damage on attacker | Chestplates | Obsidian x60 | Legendary
+| Kelp               | Permanent Dolphins Grace III and Water Breathing | Boots | Kelp x64
+| Experience         | +3% of extra damage per experience level, max of 250% | Leggings | Experience Bottle x12 | Epic
+| Phantom            | Immune to Phantom and Elytra Damage | Helmets | Phantom Membrane x8 | Epic
+| Feather            | Permanent Slow Falling | Boots | Feather x32
+| Sea                | Immune to Drowning and Guardian/Dolphin Damage | Leggings | Heart of the Sea x2
+| Anvil              | 10% Chance to cancel damage | Chestplates | Anvil x48
+| Squid              | 25% Chance to inflict Blindless for 4s on damager | Helmets | Inc Sac x48
 
 *This wiki is work-in-progress and is incomplete.*
