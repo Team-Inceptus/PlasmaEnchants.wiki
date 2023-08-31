@@ -38,5 +38,13 @@ A Normal (or empty) Rarity has the display color as Yellow, a rare rarity has th
 | Poison             | Closest entity within a 5-block radius is repeatedly poisoned | Armor | Spider Eye x64 | Rare
 | Death              | Closest entity within a 7-block radius repeatedly gets the Wither Effect | Armor | Wither Rose x48 | Legendary
 | Flint              | +35% Projectile Velocity | Ranged Weapons | Flint x64
+| Firework           | Arrows Explode on Damage | Bow | Firework Star x64
+| Blaze              | Right click to summon a Small Fireball | Bow | Blaze Rod x64 | Epic
+| Iron               | Duplicated Iron Ore Drops | Pickaxes | Iron Ingot x16
+| Gold               | Duplicated Gold Ore Drops | Pickaxes | Gold Ingot x16 | Rare
+| Diamond            | Duplicated Diamond Ore Drops | Pickaxes | Diamond x16 | Rare
+| Apple              | Leaves always drop Apples, Grass always drops Seeds | Shears | Apple x32
+| TNT                | 25% Chance to explode the current block | Pickaxes | TNT x64 | Epic
+| Farming            | Instantly break all Crops | Hoes | Hay Block x64 | Rare
 
 *This wiki is work-in-progress and is incomplete.*
