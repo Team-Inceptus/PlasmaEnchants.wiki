@@ -73,3 +73,4 @@ One of PlasmaEnchants' primary features is the 70+ Custom Enchantments within th
 | Silicon          | If your last damage was lightning damage, deal +35%/L extra damage | Melee Weapons | 4 | Siphoning | 1.17
 | Nightfall        | 30% Chance for hit targets to gain 1.5s/L of Darkness, level increases amplifier | Swords | 2 | | 1.19
 | Chaining         | 40% Chance for arrow to go through its target | Ranged Weapons | 3 | | 1.19
+| Friendship       | Every owned tamed entity within +5 blocks/L range is +1 Resistance Level, max at 7 | Helmets | 3 | | | 1.1.0
