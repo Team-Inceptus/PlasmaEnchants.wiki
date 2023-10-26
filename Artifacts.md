@@ -56,3 +56,11 @@ A Normal (or empty) Rarity has the display color as Yellow, a rare rarity has th
 | Sculk              | 300% Damage against Wardens | Melee Weapons | Echo Shard x2 | Rare | 1.19
 | Warden             | Permanent Darkness and Strength VI | Helmets | Sculk Catalyst x16 | Legendary | 1.19
 | Bamboo             | +50% Attack Knockback | Swords | Bamboo Block x64 | | 1.20
+| Oak                | Instantly Break Oak Wood-Related Materials | Axes | Oak Log x32 | | | 1.1.0
+| Birch              | Instantly Break Birch Wood-Related Materials | Axes | Birch Log x32 | | | 1.1.0
+| Spruce             | Instantly Break Spruce Wood-Related Materials | Axes | Spruce Log x32 | | | 1.1.0
+| Acacia             | Instantly Break Acacia Wood-Related Materials | Axes | Acacia Log x32 | | | 1.1.0
+| Jungle             | Instantly Break Jungle Wood-Related Materials | Axes | Jungle Log x32 | | | 1.1.0
+| Dark Oak           | Instantly Break Dark Oak Wood-Related Materials | Axes | Dark Oak Log x32 | | | 1.1.0
+| Mangrove           | Instantly Break Mangrove Wood-Related Materials | Axes | Dark Oak Log x32 | | 1.19 | 1.1.0
+| Cherry             | Instantly Break Cherry Wood-Related Materials | Axes | Dark Oak Log x32 | | 1.20 | 1.1.0
